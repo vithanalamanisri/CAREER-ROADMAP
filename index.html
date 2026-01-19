@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Career Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app-container">
+    <header class="main-header">
+      <div class="logo-area">
+        <div class="google-dot red"></div>
+        <div class="google-dot blue"></div>
+        <div class="google-dot green"></div>
+        <div class="google-dot yellow"></div>
+        <h1>Career Navigator</h1>
+      </div>
+      <p>B.Tech Roadmap Portal</p>
+    </header>
+
+    <section id="screen-branch" class="screen">
+      <h2 class="section-title">Select Your Department</h2>
+      <div class="branch-grid" id="branch-grid">
+        </div>
+    </section>
+
+    <section id="screen-year" class="screen hidden">
+      <div class="navigation-bar">
+        <button class="btn-back" onclick="showScreen('screen-branch')">← Back to Departments</button>
+      </div>
+      <h2 class="section-title" id="display-branch-name">Department Name</h2>
+      <div class="year-grid">
+        <div class="year-card" onclick="selectYear(1)">
+          <span class="year-num">01</span>
+          <div class="year-text"><h3>First Year</h3><p>Foundation & Basics</p></div>
+        </div>
+        <div class="year-card" onclick="selectYear(2)">
+          <span class="year-num">02</span>
+          <div class="year-text"><h3>Second Year</h3><p>Core Engineering</p></div>
+        </div>
+        <div class="year-card" onclick="selectYear(3)">
+          <span class="year-num">03</span>
+          <div class="year-text"><h3>Third Year</h3><p>Specialization</p></div>
+        </div>
+        <div class="year-card" onclick="selectYear(4)">
+          <span class="year-num">04</span>
+          <div class="year-text"><h3>Fourth Year</h3><p>Professional Readiness</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-info" class="screen hidden">
+      <div class="navigation-bar">
+        <button class="btn-back" onclick="showScreen('screen-year')">← Back to Year Selection</button>
+      </div>
+      <div id="roadmap-details" class="details-container">
+        </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
